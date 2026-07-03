@@ -16,31 +16,6 @@
     "dependencies": {
         "geode.node-ids": ">=1.19.0"
     },
-    "settings": {
-        "connection-title": {
-            "type": "title",
-            "name": "Connection"
-        },
-        "base-url": {
-            "type": "string",
-            "name": "Server URL",
-            "description": "Base URL of the WaveBet server. No trailing slash. This must match the origin the server treats as same-origin, or authenticated POSTs (betting, daily) will fail the CSRF check.",
-            "default": "https://wavebet.itzar.dev"
-        },
-        "live-title": {
-            "type": "title",
-            "name": "Live Updates"
-        },
-        "poll-interval": {
-            "type": "float",
-            "name": "Refresh interval (s)",
-            "description": "How often the live market list re-fetches from the server.",
-            "default": 4.0,
-            "min": 1.0,
-            "max": 60.0,
-            "control": { "arrows": true, "slider": true, "input": true }
-        }
-    },
     "tags": ["online"],
     "resources": {
         "sprites": [

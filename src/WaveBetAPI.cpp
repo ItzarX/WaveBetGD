@@ -25,10 +25,7 @@ API& API::get() {
 }
 
 std::string API::baseUrl() const {
-    auto url = Mod::get()->getSettingValue<std::string>("base-url");
-    while (!url.empty() && url.back() == '/') url.pop_back();
-    if (url.empty()) url = "https://wavebet.itzar.dev";
-    return url;
+    return "https://wavebet.itzar.dev";
 }
 
 std::string API::authToken() const {
